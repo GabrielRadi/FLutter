@@ -29,6 +29,7 @@ Api DummyJSON Recipes
 # Como Executar:
 
 Instale o Flutter
+Baixe o Arquivo "App.zip" e extraia ele na pasta de projetos do AndroidStudio
 Instale todas as dependencias
 garanta que os arquivos dart estejam na pasta /lib
 
